@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Recipe Finder</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fa fa-utensils"></i>Recipe Finder</h1>
+            <p>Find delicious recipes for any occasion!</p>
+        </header>
+        <p id="api-link">
+            Data from   <a href="https://www.themealdb.com/api/json/v1/1/search.php?s=Arrabiata">TheMealDB</a><i class="fa fa-user-chef"></i>
+        </p>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search for a recipe...">
+            <button id="search-button"><i class="fa fa-search"></i></button>
+
+
+            
+        </div>
+        <div id="error-container" class="hidden">
+            <p>No Meal Found</p>
+        </div>
+
+        <div id="result-heading"></div>
+        <div id="meals" class="meal-container"></div>
+        <div id="meal-detail" class="hidden">
+            <button id="back-button">
+                <i class="fa fa-arrow-left"></i>
+            Back to Recipe</button>
+            <div id="meal-detail-content" class="meal-details-content"></div>
+        </div>
+
+    </div>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
